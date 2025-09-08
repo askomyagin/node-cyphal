@@ -1,0 +1,33 @@
+{
+  "name": "@askomyagin/node-cyphal",
+  "version": "1.0.0",
+  "description": "Cyphal over CAN implementation with File.Write service support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "publish:github": "npm publish --registry=https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "cyphal",
+    "can",
+    "uavcan",
+    "serialport"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "serialport": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "typescript": "^5.6.3"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  }
+}
